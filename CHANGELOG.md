@@ -1,6 +1,6 @@
 ## Changelog
 
-6.0.3
+6.0.3 - 2026-11-30
 - Fixed the PHP version check failing when `open_basedir` is enabled by using the canonical PHP releases URL.
 
 6.0.2 - 2026-11-23
