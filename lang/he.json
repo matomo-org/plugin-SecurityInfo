@@ -1,7 +1,9 @@
 {
     "SecurityInfo": {
+        "PluginDescription": "מידע אבטחה ושיפורים מוצעים לסביבת ה-PHP שלכם. אינו מחליף שיטות פיתוח מאובטחות או ביקורת קוד ויישום. מבוסס על PhpSecInfo של PHP Security Consortium.",
+        "Result": "תוצאה",
         "Security": "אבטחה",
-        "Test": "בדיקה",
-        "Result": "תוצאה"
+        "SecurityInformation": "מידע אבטחה של PHP",
+        "Test": "בדיקה"
     }
 }
