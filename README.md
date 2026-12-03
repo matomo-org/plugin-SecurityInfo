@@ -1,6 +1,6 @@
 # Matomo SecurityInfo Plugin
 
-[![Build Status](https://github.com/matomo-org/plugin-SecurityInfo/actions/workflows/matomo-tests.yml/badge.svg?branch=4.x-dev)](https://github.com/matomo-org/plugin-SecurityInfo/actions/workflows/matomo-tests.yml)
+[![Build Status](https://github.com/matomo-org/plugin-SecurityInfo/actions/workflows/matomo-tests.yml/badge.svg)](https://github.com/matomo-org/plugin-SecurityInfo/actions/workflows/matomo-tests.yml)
 
 ## Description
 
