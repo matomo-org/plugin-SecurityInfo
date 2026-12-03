@@ -1,8 +1,9 @@
 {
     "SecurityInfo": {
+        "PluginDescription": "Thông tin bảo mật và các cải tiến được đề xuất cho môi trường PHP. Tiện ích không thay thế các phương pháp phát triển an toàn hay việc kiểm tra mã/ứng dụng. Dựa trên PhpSecInfo của PHP Security Consortium.",
+        "Result": "Kết quả",
         "Security": "Bảo mật",
         "SecurityInformation": "Thông tin bảo mật PHP",
-        "Test": "Thử nghiệm",
-        "Result": "Kết quả"
+        "Test": "Thử nghiệm"
     }
 }
