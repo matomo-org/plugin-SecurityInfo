@@ -1,8 +1,9 @@
 {
     "SecurityInfo": {
+        "PluginDescription": "ข้อมูลความปลอดภัยและข้อเสนอแนะในการปรับปรุงสภาพแวดล้อม PHP ไม่สามารถใช้แทนแนวปฏิบัติการพัฒนาที่ปลอดภัยหรือการตรวจสอบโค้ด/แอปพลิเคชันได้ โดยอ้างอิง PhpSecInfo จาก PHP Security Consortium",
+        "Result": "ผลลัพธ์การตรวจสอบ",
         "Security": "ความปลอดภัย",
-        "SecurityInformation": "ความปลอดภัยของ PHP",
-        "Test": "คำสั่ง",
-        "Result": "ผลลัพธ์การตรวจสอบ"
+        "SecurityInformation": "ข้อมูลความปลอดภัยของ PHP",
+        "Test": "คำสั่ง"
     }
 }
