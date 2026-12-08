@@ -1,8 +1,9 @@
 {
     "SecurityInfo": {
+        "PluginDescription": "Turvateave ja soovituslikud täiustused sinu PHP-keskkonna jaoks. See ei asenda turvalisi arendusvõtteid ega koodi või rakenduse auditeerimist. Põhineb PHP Security Consortiumi tööriistal PhpSecInfo.",
+        "Result": "Tulemus",
         "Security": "Turvalisus",
         "SecurityInformation": "PHP turvalisuse info",
-        "Test": "Testi",
-        "Result": "Tulemus"
+        "Test": "Testi"
     }
 }
