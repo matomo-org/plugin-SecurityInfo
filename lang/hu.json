@@ -1,9 +1,9 @@
 {
     "SecurityInfo": {
-        "PluginDescription": "A PhpSecInfo alapján - PHP Security Consortium. Ez a bővítmény biztonsági információkat biztosít az Ön PHP környezetéről és javaslatokat azok javításáról. Több rétegben közelíti meg a biztonságot. Nem írja felül sem a biztonsági fejlesztési gyakorlatokat, sem az auditokat a kód\/alkalmazásokkal kapcsolatban.",
+        "PluginDescription": "Biztonsági információkat és fejlesztési javaslatokat nyújt a PHP-környezetéhez. Nem helyettesíti a biztonságos fejlesztési gyakorlatokat, sem a kód vagy az alkalmazás auditálását. A PHP Security Consortium PhpSecInfo eszközére épül.",
+        "Result": "Eredmény",
         "Security": "Biztonság",
         "SecurityInformation": "PHP biztonsági információ",
-        "Test": "Teszt",
-        "Result": "Eredmény"
+        "Test": "Teszt"
     }
 }
