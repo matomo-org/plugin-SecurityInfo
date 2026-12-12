@@ -1,1 +1,9 @@
-{}
+{
+    "SecurityInfo": {
+        "PluginDescription": "Informazzjoni dwar is-sigurtà u titjib issuġġerit għall-ambjent PHP tiegħek. Ma tissostitwixxix prattiki ta' żvilupp sigur, u lanqas l-awditjar tal-kodiċi/applikazzjoni. Ibbażat fuq PhpSecInfo mill-PHP Security Consortium.",
+        "Result": "Riżultat",
+        "Security": "Sigurtà",
+        "SecurityInformation": "Informazzjoni dwar is-Sigurtà tal-PHP",
+        "Test": "Test"
+    }
+}

@@ -1,8 +1,9 @@
 {
     "SecurityInfo": {
+        "PluginDescription": "Saugumo informacija ir siūlomi jūsų PHP aplinkos patobulinimai. Tai nepakeičia saugaus programavimo praktikos ar kodo bei programos audito. Pagrįsta PHP Security Consortium projektu PhpSecInfo.",
+        "Result": "Rezultatas",
         "Security": "Saugumas",
         "SecurityInformation": "PHP saugumo informacija",
-        "Test": "Testas",
-        "Result": "Rezultatas"
+        "Test": "Testas"
     }
 }
