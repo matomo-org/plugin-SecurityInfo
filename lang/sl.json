@@ -1,9 +1,9 @@
 {
     "SecurityInfo": {
-        "PluginDescription": "Ta vtičnik, ki temelji na programski kodi PhpSecInfo mednarodne skupine PHP Security Consortium, omogoča informacije o varnosti vašega PHP okolja in ponuja nasvete za izboljšave. Orodje ne nadomešča dobre prakse pri razvoju programske kode nit ne nadzira same programske kode.",
+        "PluginDescription": "Varnostne informacije in predlagane izboljšave za vaše okolje PHP. Ne nadomešča varnih razvojnih praks ali revizije kode oziroma aplikacije. Temelji na PhpSecInfo organizacije PHP Security Consortium.",
+        "Result": "Rezultat",
         "Security": "Varnost",
-        "SecurityInformation": "PHP varnostni podatki",
-        "Test": "Test",
-        "Result": "Rezultat"
+        "SecurityInformation": "Varnostne informacije o PHP",
+        "Test": "Test"
     }
 }
