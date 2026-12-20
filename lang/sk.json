@@ -1,8 +1,9 @@
 {
     "SecurityInfo": {
+        "PluginDescription": "Bezpečnostné informácie a navrhované zlepšenia pre vaše prostredie PHP. Nenahrádza bezpečné vývojové postupy ani audit kódu či aplikácie. Založené na PhpSecInfo od PHP Security Consortium.",
+        "Result": "Výsledok",
         "Security": "Bezpečnosť",
         "SecurityInformation": "Bezpečnostné informácie PHP",
-        "Test": "Test",
-        "Result": "Výsledok"
+        "Test": "Test"
     }
 }
