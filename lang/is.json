@@ -1,1 +1,9 @@
-{}
+{
+    "SecurityInfo": {
+        "PluginDescription": "Öryggisupplýsingar og tillögur að úrbótum fyrir PHP umhverfið þitt. Þetta kemur ekki í stað öruggra þróunarvenja né úttektar á kóðanum/forritinu. Byggt á PhpSecInfo frá PHP Security Consortium.",
+        "Result": "Niðurstaða",
+        "Security": "Öryggi",
+        "SecurityInformation": "PHP öryggisupplýsingar",
+        "Test": "Prófun"
+    }
+}
