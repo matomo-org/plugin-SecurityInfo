@@ -1,5 +1,8 @@
 ## Changelog
 
+6.0.8
+- Removed an unused constant containing an obsolete external URL
+
 6.0.7 - 2026-12-28
 - Updated translations
 
