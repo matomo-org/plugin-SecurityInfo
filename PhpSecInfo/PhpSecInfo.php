@@ -26,12 +26,6 @@ define('PHPSECINFO_VERSION', '0.2.2');
 define('PHPSECINFO_BUILD', '20080723');
 
 /**
- * Homepage for phpsecinfo project
- *
- */
-define('PHPSECINFO_URL', 'http://phpsecinfo.com');
-
-/**
  * The base folder where views are stored.  Include trailing slash
  *
  */
